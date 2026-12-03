@@ -1,0 +1,34 @@
+{
+ "id": "k12_ink",
+ "name": "国风雅韵",
+ "scenes": [
+  "语文",
+  "历史",
+  "传统文化",
+  "鉴赏"
+ ],
+ "colors": {
+  "primary": "A23B2C",
+  "primary_dark": "5E2118",
+  "accent": "B48A4E",
+  "bg": "F5EFE4",
+  "bg2": "FBF8F2",
+  "surface": "FFFDF8",
+  "tint": "EDE2CF",
+  "accent_tint": "F3E7D3",
+  "text": "2A221D",
+  "muted": "7E7166",
+  "line": "E2D5BF"
+ },
+ "fonts": {
+  "title": "微软雅黑",
+  "body": "微软雅黑",
+  "num": "Georgia"
+ },
+ "radius": 6,
+ "shadow": false,
+ "overlay": "light",
+ "illustration_style": "中国传统工笔淡彩插画风格，宣纸肌理，朱红与赭石点缀，大量留白，意境悠远，无文字",
+ "style": "editorial",
+ "photo_frame": "round"
+}

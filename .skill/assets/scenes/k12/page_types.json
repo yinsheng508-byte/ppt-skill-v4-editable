@@ -1,0 +1,880 @@
+[
+ {
+  "id": "k12.cover",
+  "name": "封面",
+  "use_when": "每套第一页",
+  "focus": "大标题 + 情境大图",
+  "skeleton": {
+   "layout": "page",
+   "kind": "cover",
+   "kicker": "人教版 · 七年级上册 · 生物",
+   "title": "植物体的结构层次",
+   "subtitle": "跟着番茄去探秘",
+   "meta": "第一单元 第三章 第三节",
+   "image": {
+    "source": "ref_ppt",
+    "file": "<素材路径>",
+    "note": "情境主图（真实照片，横图，可满版）"
+   }
+  }
+ },
+ {
+  "id": "k12.goals",
+  "name": "课标概念 / 核心素养目标",
+  "use_when": "封面后 1 页",
+  "focus": "标签+说明，配一张情境图",
+  "skeleton": {
+   "layout": "page",
+   "title": "核心素养目标",
+   "preset": "media_right",
+   "regions": {
+    "text": {
+     "items": [
+      {
+       "type": "kv",
+       "items": [
+        [
+         "生命观念",
+         "……"
+        ],
+        [
+         "科学思维",
+         "……"
+        ],
+        [
+         "探究实践",
+         "……"
+        ],
+        [
+         "态度责任",
+         "……"
+        ]
+       ]
+      }
+     ]
+    },
+    "media": {
+     "items": [
+      {
+       "type": "figure",
+       "image": {
+        "source": "ref_ppt",
+        "file": "<素材路径>",
+        "note": "课堂/实验场景照片"
+       }
+      }
+     ]
+    }
+   }
+  }
+ },
+ {
+  "id": "k12.situation",
+  "name": "情境导入（问题驱动）",
+  "use_when": "开课第一页内容页；整节课的情境主线从这里抛出",
+  "focus": "情境照片 + 2–3 个驱动问题",
+  "skeleton": {
+   "layout": "page",
+   "kicker": "情境导入",
+   "title": "我的生态角怎么了？",
+   "lead": {
+    "text": "一句话情境（谁、在哪、遇到什么问题）",
+    "tag": "情境"
+   },
+   "regions": {
+    "main": [
+     {
+      "type": "cards",
+      "cols": 3,
+      "items": [
+       {
+        "title": "问题一",
+        "text": "鱼缸里出现好多绿细丝，这是什么？",
+        "image": {
+         "source": "web",
+         "file": "<素材路径>",
+         "note": "问题一对应照片"
+        }
+       },
+       {
+        "title": "问题二",
+        "text": "……",
+        "image": {
+         "source": "ref_ppt",
+         "file": "<素材路径>",
+         "note": "问题二照片"
+        }
+       },
+       {
+        "title": "问题三",
+        "text": "……",
+        "image": {
+         "source": "ref_ppt",
+         "file": "<素材路径>",
+         "note": "问题三照片"
+        }
+       }
+      ]
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": "k12.observe",
+  "name": "探究观察（左文右图 + 圆形放大）",
+  "use_when": "观察实物 / 显微结构，归纳特点与功能",
+  "focus": "实物照片 + 显微放大圆",
+  "skeleton": {
+   "layout": "page",
+   "kicker": "探番茄之秘",
+   "title": "果皮——保护组织",
+   "lead": {
+    "text": "观察番茄果皮细胞，描述特点，推测功能。",
+    "tag": "合作探究"
+   },
+   "preset": "media_right",
+   "regions": {
+    "text": {
+     "items": [
+      {
+       "type": "kv",
+       "items": [
+        [
+         "特点",
+         "细胞排列紧密"
+        ],
+        [
+         "功能",
+         "保护内部结构"
+        ]
+       ],
+       "reveal": true
+      }
+     ]
+    },
+    "media": {
+     "items": [
+      {
+       "type": "figure",
+       "image": {
+        "source": "ref_ppt",
+        "file": "<素材路径>",
+        "note": "番茄果实照片"
+       },
+       "magnify": {
+        "image": {
+         "source": "ref_ppt",
+         "file": "<素材路径>",
+         "note": "果皮细胞显微照片"
+        },
+        "at": [
+         0.3,
+         0.4
+        ],
+        "pos": "br",
+        "size": 0.5,
+        "label": "果皮细胞"
+       }
+      }
+     ]
+    }
+   },
+   "summary": "保护组织：细胞排列紧密，起保护作用"
+  }
+ },
+ {
+  "id": "k12.annotate",
+  "name": "结构标注图（引线 + 点击出名称）",
+  "use_when": "认识结构、器官、部位（植株、动物、器官、装置）",
+  "focus": "一张大图 + 引线标签",
+  "skeleton": {
+   "layout": "page",
+   "kicker": "观番茄植株",
+   "title": "绿色开花植物的六大器官",
+   "preset": "full",
+   "regions": {
+    "main": [
+     {
+      "type": "figure",
+      "image": {
+       "source": "ref_ppt",
+       "file": "<素材路径>",
+       "note": "植株整体照片/课本图"
+      },
+      "labels": [
+       {
+        "text": "花",
+        "x": 0.62,
+        "y": 0.35,
+        "side": "right",
+        "reveal": true
+       },
+       {
+        "text": "叶",
+        "x": 0.4,
+        "y": 0.45,
+        "side": "left",
+        "reveal": true
+       },
+       {
+        "text": "根",
+        "x": 0.5,
+        "y": 0.92,
+        "side": "left",
+        "reveal": true
+       }
+      ]
+     }
+    ]
+   },
+   "summary": "根、茎、叶是营养器官；花、果实、种子是生殖器官"
+  }
+ },
+ {
+  "id": "k12.experiment",
+  "name": "实验步骤（照片串）",
+  "use_when": "实验操作、制作装片、观察流程",
+  "focus": "3–5 张步骤照片 + 箭头",
+  "skeleton": {
+   "layout": "page",
+   "kicker": "深探细观",
+   "title": "制作水绵临时装片",
+   "lead": {
+    "text": "小组合作：制作 2–3 个不同部位的装片，观察并描述结构。",
+    "tag": "小组合作"
+   },
+   "regions": {
+    "main": [
+     {
+      "type": "photo_steps",
+      "steps": [
+       {
+        "image": {
+         "source": "ref_ppt",
+         "file": "<素材路径>",
+         "note": "步骤1照片"
+        },
+        "caption": "滴清水"
+       },
+       {
+        "image": {
+         "source": "ref_ppt",
+         "file": "<素材路径>",
+         "note": "步骤2照片"
+        },
+        "caption": "取材展平"
+       },
+       {
+        "image": {
+         "source": "ref_ppt",
+         "file": "<素材路径>",
+         "note": "步骤3照片"
+        },
+        "caption": "盖盖玻片"
+       },
+       {
+        "image": {
+         "source": "ref_ppt",
+         "file": "<素材路径>",
+         "note": "步骤4照片"
+        },
+        "caption": "显微观察"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": "k12.gallery",
+  "name": "图片网格 + 一句归纳",
+  "use_when": "同类事物举例（常见藻类、代表动物、生活实例）",
+  "focus": "3–6 张同尺寸真实照片",
+  "skeleton": {
+   "layout": "page",
+   "kicker": "其他常见的藻类",
+   "title": "海洋藻类",
+   "regions": {
+    "main": [
+     {
+      "type": "gallery",
+      "images": [
+       {
+        "source": "ref_ppt",
+        "file": "<素材路径>",
+        "note": "海带",
+        "caption": "海带"
+       },
+       {
+        "source": "ref_ppt",
+        "file": "<素材路径>",
+        "note": "紫菜",
+        "caption": "紫菜"
+       },
+       {
+        "source": "ref_ppt",
+        "file": "<素材路径>",
+        "note": "裙带菜",
+        "caption": "裙带菜"
+       }
+      ]
+     }
+    ]
+   },
+   "summary": "藻类是能进行光合作用的结构简单的生物"
+  }
+ },
+ {
+  "id": "k12.compare",
+  "name": "对比（VS / 前后）",
+  "use_when": "两类事物对比、实验前后、正反方",
+  "focus": "左右两张图 + 要点",
+  "skeleton": {
+   "layout": "page",
+   "kicker": "深探细观3",
+   "title": "哪种植物有输导组织？",
+   "regions": {
+    "main": [
+     {
+      "type": "versus",
+      "left": {
+       "title": "苔藓植物",
+       "image": {
+        "source": "ref_ppt",
+        "file": "<素材路径>",
+        "note": "插入红墨水后的苔藓"
+       },
+       "points": [
+        "叶片没有变红"
+       ]
+      },
+      "right": {
+       "title": "蕨类植物",
+       "image": {
+        "source": "ref_ppt",
+        "file": "<素材路径>",
+        "note": "插入红墨水后的蕨类"
+       },
+       "points": [
+        "叶脉变红"
+       ]
+      },
+      "reveal": true
+     }
+    ]
+   },
+   "summary": "苔藓植物没有输导组织，蕨类植物有输导组织"
+  }
+ },
+ {
+  "id": "k12.blanks",
+  "name": "挖空填写（点击出答案）",
+  "use_when": "典例动物/概念的分项归纳，学生边听边填",
+  "focus": "左挖空 + 右结构图",
+  "skeleton": {
+   "layout": "page",
+   "kicker": "刺胞动物",
+   "title": "典例动物——水螅",
+   "preset": "media_right",
+   "regions": {
+    "text": {
+     "items": [
+      {
+       "type": "blanks",
+       "lines": [
+        "①生活环境：{{淡水}}。",
+        "②体形：{{辐射对称}}。",
+        "③有{{口}}无{{肛门}}。"
+       ],
+       "spread": true
+      }
+     ]
+    },
+    "media": {
+     "items": [
+      {
+       "type": "figure",
+       "image": {
+        "source": "textbook",
+        "file": "<素材路径>",
+        "note": "水螅结构图（课本）"
+       },
+       "labels": [
+        {
+         "text": "触手",
+         "x": 0.3,
+         "y": 0.2
+        }
+       ]
+      }
+     ]
+    }
+   }
+  }
+ },
+ {
+  "id": "k12.table",
+  "name": "表格总结（点击逐格出答案）",
+  "use_when": "几类事物多维对比、课本表格填写",
+  "focus": "原生表格",
+  "skeleton": {
+   "layout": "page",
+   "kicker": "结合课本 P44",
+   "title": "植物的几种主要组织",
+   "regions": {
+    "main": [
+     {
+      "type": "table",
+      "columns": [
+       "组织名称",
+       "分布",
+       "细胞特点",
+       "功能"
+      ],
+      "rows": [
+       [
+        "分生组织",
+        "根尖、芽尖",
+        "细胞小、分裂能力强",
+        "分裂、分化"
+       ],
+       [
+        "保护组织",
+        "根茎叶表面",
+        "排列紧密",
+        "保护"
+       ]
+      ],
+      "reveal_cols": [
+       2,
+       3
+      ]
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": "k12.tree",
+  "name": "知识小结（大括号分类 / 概念图）",
+  "use_when": "课堂小结、分类体系",
+  "focus": "大括号层级",
+  "skeleton": {
+   "layout": "page",
+   "kicker": "知识小结",
+   "title": "植物体的结构层次",
+   "preset": "media_right",
+   "regions": {
+    "text": {
+     "items": [
+      {
+       "type": "tree",
+       "root": "植物体",
+       "branches": [
+        {
+         "label": "器官",
+         "items": [
+          "营养器官：根、茎、叶",
+          "生殖器官：花、果实、种子"
+         ]
+        },
+        {
+         "label": "组织",
+         "items": [
+          "分生、保护、输导、营养、机械组织"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    "media": {
+     "items": [
+      {
+       "type": "figure",
+       "image": {
+        "source": "ref_ppt",
+        "file": "<素材路径>",
+        "note": "植株抠图"
+       }
+      }
+     ]
+    }
+   }
+  }
+ },
+ {
+  "id": "k12.chain",
+  "name": "结构层次链",
+  "use_when": "从微观到宏观、先后顺序",
+  "focus": "概念链 + 点击逐级出现",
+  "skeleton": {
+   "layout": "page",
+   "kicker": "结番茄之果",
+   "title": "由微观到宏观",
+   "regions": {
+    "main": [
+     {
+      "type": "chain",
+      "items": [
+       {
+        "text": "细胞",
+        "below": "番茄果肉细胞"
+       },
+       {
+        "text": "组织",
+        "below": "保护、营养组织"
+       },
+       {
+        "text": "器官",
+        "below": "果实"
+       },
+       {
+        "text": "植物体",
+        "below": "番茄植株"
+       }
+      ],
+      "reveal": true
+     },
+     {
+      "type": "gallery",
+      "images": [
+       {
+        "source": "ref_ppt",
+        "file": "<素材路径>",
+        "note": "细胞显微图"
+       },
+       {
+        "source": "ref_ppt",
+        "file": "<素材路径>",
+        "note": "组织图"
+       },
+       {
+        "source": "ref_ppt",
+        "file": "<素材路径>",
+        "note": "果实"
+       },
+       {
+        "source": "ref_ppt",
+        "file": "<素材路径>",
+        "note": "植株"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": "k12.qa",
+  "name": "问题链 / 思维训练",
+  "use_when": "迁移应用、生活解释、古诗文中的科学",
+  "focus": "问题 + 参考答案（点击）+ 配图",
+  "skeleton": {
+   "layout": "page",
+   "kicker": "古话议今",
+   "title": "“藕断丝连”的丝是什么？",
+   "preset": "media_right",
+   "regions": {
+    "text": {
+     "items": [
+      {
+       "type": "qa",
+       "label": "问题1",
+       "q": "藕是植物体的什么器官？",
+       "a": "藕是植物的茎。"
+      },
+      {
+       "type": "qa",
+       "label": "问题2",
+       "q": "“丝”是什么组织？",
+       "a": "输导组织。"
+      }
+     ],
+     "valign": "spread"
+    },
+    "media": {
+     "items": [
+      {
+       "type": "figure",
+       "image": {
+        "source": "web",
+        "file": "<素材路径>",
+        "note": "藕断丝连照片"
+       }
+      }
+     ]
+    }
+   }
+  }
+ },
+ {
+  "id": "k12.quiz",
+  "name": "习题（答案字母点击出现在括号里）",
+  "use_when": "练习、变式训练、中考链接",
+  "focus": "题干 + 选项 + 解析",
+  "skeleton": {
+   "layout": "page",
+   "kicker": "中考链接",
+   "title": "（2024·甘肃兰州）",
+   "regions": {
+    "main": [
+     {
+      "type": "quiz",
+      "stem": "……特有的结构层次是",
+      "options": [
+       "细胞",
+       "组织",
+       "器官",
+       "系统"
+      ],
+      "answer": "D",
+      "explanation": "……"
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": "k12.group",
+  "name": "合作学习 + 计时",
+  "use_when": "小组讨论、限时任务",
+  "focus": "任务要点 + 计时器",
+  "skeleton": {
+   "layout": "page",
+   "kicker": "合作学习",
+   "title": "小组讨论",
+   "preset": "hero",
+   "regions": {
+    "main": {
+     "items": [
+      {
+       "type": "bullets",
+       "items": [
+        "……",
+        "……"
+       ],
+       "marker": "num"
+      }
+     ]
+    },
+    "side": {
+     "items": [
+      {
+       "type": "timer",
+       "minutes": 3,
+       "text": "小组讨论"
+      }
+     ]
+    }
+   }
+  }
+ },
+ {
+  "id": "k12.boldface",
+  "name": "教材黑体字",
+  "use_when": "课末回到课本原文",
+  "focus": "黑体字逐条 + 页码",
+  "skeleton": {
+   "layout": "page",
+   "kicker": "教材黑体字",
+   "title": "本节要记住的",
+   "regions": {
+    "main": [
+     {
+      "type": "bullets",
+      "items": [
+       "……（P60）",
+       "……（P61）"
+      ],
+      "marker": "num"
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": "k12.glossed",
+  "name": "疏通文意（原文 + 编号注释 + 翻译）",
+  "use_when": "文言文逐章疏通",
+  "focus": "原文卡 + 注释区 + 翻译",
+  "skeleton": {
+   "layout": "page",
+   "kicker": "疏通文意",
+   "title": "第一章",
+   "preset": "two_bottom",
+   "regions": {
+    "tl": {
+     "grid": [
+      0,
+      24,
+      0,
+      8
+     ],
+     "items": [
+      {
+       "type": "glossed",
+       "segments": [
+        [
+         "子",
+         1
+        ],
+        [
+         "曰：“学",
+         null
+        ],
+        [
+         "而",
+         2
+        ],
+        [
+         "时习",
+         3
+        ],
+        [
+         "之……”",
+         null
+        ]
+       ],
+       "notes": [
+        [
+         1,
+         "子",
+         "古代对男子的尊称，这里指孔子"
+        ],
+        [
+         2,
+         "而",
+         "连词，表顺接"
+        ],
+        [
+         3,
+         "时习",
+         "按时温习"
+        ]
+       ],
+       "source": "（《学而》）"
+      }
+     ]
+    },
+    "bottom": {
+     "grid": [
+      0,
+      16,
+      8,
+      4
+     ],
+     "items": [
+      {
+       "type": "note",
+       "title": "翻译",
+       "text": "孔子说：……",
+       "reveal": true
+      }
+     ]
+    },
+    "tr": {
+     "grid": [
+      16,
+      8,
+      8,
+      4
+     ],
+     "items": [
+      {
+       "type": "figure",
+       "image": {
+        "source": "ai",
+        "file": "<素材路径>",
+        "note": "情境插画"
+       }
+      }
+     ]
+    }
+   }
+  }
+ },
+ {
+  "id": "k12.headcards",
+  "name": "文言字头卡（一词多义 / 通假字）",
+  "use_when": "文言清单",
+  "focus": "三列字头卡",
+  "skeleton": {
+   "layout": "page",
+   "kicker": "文言清单",
+   "title": "一词多义",
+   "regions": {
+    "main": [
+     {
+      "type": "headcards",
+      "items": [
+       {
+        "head": "知",
+        "rows": [
+         [
+          "人不**知**而不愠",
+          "动词，了解"
+         ],
+         [
+          "温故而**知**新",
+          "动词，得到"
+         ]
+        ]
+       },
+       {
+        "head": "而",
+        "rows": [
+         [
+          "人不知**而**不愠",
+          "连词，表转折"
+         ]
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": "k12.section",
+  "name": "环节过渡页（≤2 页）",
+  "use_when": "环节切换且需要一个驱动问题时；不要每个环节都放",
+  "focus": "序号 + 环节名 + 问题 + 情境图",
+  "skeleton": {
+   "layout": "page",
+   "kind": "section",
+   "number": "环节二",
+   "title": "探番茄之秘",
+   "question": "番茄的果皮、果肉、筋络分别由什么组织构成？",
+   "image": {
+    "source": "ref_ppt",
+    "file": "<素材路径>",
+    "note": "情境照片"
+   }
+  }
+ },
+ {
+  "id": "k12.closing",
+  "name": "作业 / 结束",
+  "use_when": "最后一页",
+  "focus": "回到情境 + 作业要点",
+  "skeleton": {
+   "layout": "page",
+   "kind": "closing",
+   "title": "课后作业",
+   "subtitle": "……",
+   "points": [
+    "……",
+    "……"
+   ],
+   "image": {
+    "source": "ref_ppt",
+    "file": "<素材路径>",
+    "note": "情境照片"
+   }
+  }
+ }
+]

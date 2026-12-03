@@ -1,0 +1,34 @@
+{
+ "id": "academic_blue",
+ "name": "学术答辩蓝",
+ "scenes": [
+  "毕业答辩",
+  "开题",
+  "组会",
+  "科研汇报"
+ ],
+ "colors": {
+  "primary": "0F4FA8",
+  "primary_dark": "0A2E63",
+  "accent": "C8332B",
+  "bg": "F4F6FA",
+  "bg2": "FFFFFF",
+  "surface": "FFFFFF",
+  "tint": "E2E9F5",
+  "accent_tint": "FBE7E5",
+  "text": "162133",
+  "muted": "62708A",
+  "line": "D9E0EC"
+ },
+ "fonts": {
+  "title": "微软雅黑",
+  "body": "微软雅黑",
+  "num": "Arial"
+ },
+ "radius": 8,
+ "shadow": true,
+ "overlay": "dark",
+ "illustration_style": "严谨的科研主视觉，深蓝色调的抽象科学纹理与光线，简洁大气，无文字",
+ "style": "editorial",
+ "photo_frame": "round"
+}

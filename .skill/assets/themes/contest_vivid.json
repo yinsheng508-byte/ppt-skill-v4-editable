@@ -1,0 +1,33 @@
+{
+ "id": "contest_vivid",
+ "name": "创赛活力紫",
+ "scenes": [
+  "创新创业大赛",
+  "路演",
+  "项目展示"
+ ],
+ "colors": {
+  "primary": "5B3FE0",
+  "primary_dark": "24166B",
+  "accent": "FF6B4A",
+  "bg": "F3F1FF",
+  "bg2": "FFFFFF",
+  "surface": "FFFFFF",
+  "tint": "E5E0FF",
+  "accent_tint": "FFE7E1",
+  "text": "17152E",
+  "muted": "6A6888",
+  "line": "E0DCF5"
+ },
+ "fonts": {
+  "title": "微软雅黑",
+  "body": "微软雅黑",
+  "num": "Arial"
+ },
+ "radius": 18,
+ "shadow": true,
+ "overlay": "dark",
+ "illustration_style": "现代科技感3D渲染插画，紫色与珊瑚橙渐变光效，明快有活力，无文字",
+ "style": "board",
+ "photo_frame": "round"
+}

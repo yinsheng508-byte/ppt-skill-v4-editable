@@ -1,0 +1,9 @@
+# 必需
+python-pptx>=0.6.21
+python-docx>=0.8.11
+Pillow>=9.0
+lxml>=4.9
+# 可选：没有 poppler（pdftoppm/pdftotext）时处理 PDF；Windows 推荐安装
+pymupdf>=1.24
+# 可选：更干净的 AI 插画去白底（体积较大，按需安装）
+# rembg

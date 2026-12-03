@@ -1,0 +1,8 @@
+.DS_Store
+__pycache__/
+*.pyc
+PPT输出/*
+!PPT输出/.gitkeep
+输入资料/*
+!输入资料/.gitkeep
+主题库/_草稿/

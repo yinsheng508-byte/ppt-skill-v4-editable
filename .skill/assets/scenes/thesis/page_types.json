@@ -1,0 +1,583 @@
+[
+ {
+  "id": "th.cover",
+  "name": "封面",
+  "use_when": "第一页",
+  "focus": "居中标题 + 汇报信息 + 校徽",
+  "skeleton": {
+   "layout": "page",
+   "kind": "cover",
+   "title": "园区综合能源系统负荷预测与优化调度",
+   "subtitle": "硕士学位论文开题报告",
+   "info": [
+    "汇报人：＿＿",
+    "导师：＿＿",
+    "2026 年 11 月"
+   ]
+  }
+ },
+ {
+  "id": "th.agenda",
+  "name": "汇报安排",
+  "use_when": "第二页",
+  "focus": "编号目录",
+  "skeleton": {
+   "layout": "page",
+   "kind": "agenda",
+   "title": "汇报安排",
+   "items": [
+    {
+     "title": "研究背景与问题"
+    },
+    {
+     "title": "研究内容与方法"
+    },
+    {
+     "title": "预期成果与计划"
+    }
+   ]
+  }
+ },
+ {
+  "id": "th.background",
+  "name": "P01 背景需求",
+  "use_when": "研究背景、现实需求",
+  "focus": "图 + 关键问题",
+  "skeleton": {
+   "layout": "page",
+   "number": "1.1",
+   "title": "研究背景与核心需求",
+   "lead": {
+    "text": "一句话判断：为什么要做"
+   },
+   "preset": "mosaic",
+   "regions": {
+    "left": {
+     "items": [
+      {
+       "type": "figure",
+       "image": {
+        "source": "ref_ppt",
+        "file": "<素材路径>",
+        "note": "现实场景/统计图"
+       },
+       "caption": "图注写清来源"
+      }
+     ]
+    },
+    "rt": {
+     "items": [
+      {
+       "type": "section",
+       "head": "现实需求",
+       "items": [
+        "……",
+        "……"
+       ]
+      }
+     ]
+    },
+    "rb": {
+     "items": [
+      {
+       "type": "section",
+       "head": "关键问题",
+       "items": [
+        "……",
+        "……"
+       ]
+      }
+     ]
+    }
+   },
+   "summary": "落脚点一句话"
+  }
+ },
+ {
+  "id": "th.bottleneck",
+  "name": "P02 双栏对比（瓶颈 / 前后）",
+  "use_when": "两个瓶颈、现有方法不足",
+  "focus": "两栏：标题带 + 图 + 要点",
+  "skeleton": {
+   "layout": "page",
+   "number": "1.2",
+   "title": "现有方法的两个瓶颈",
+   "lead": "……",
+   "preset": "split",
+   "regions": {
+    "left": {
+     "head": "瓶颈一：……",
+     "fill": "card",
+     "items": [
+      {
+       "type": "figure",
+       "image": {
+        "source": "ref_ppt",
+        "file": "<素材路径>",
+        "note": "示意数据图"
+       }
+      },
+      {
+       "type": "bullets",
+       "items": [
+        "……"
+       ]
+      }
+     ]
+    },
+    "right": {
+     "head": "瓶颈二：……",
+     "fill": "card",
+     "items": [
+      {
+       "type": "figure",
+       "image": {
+        "source": "ref_ppt",
+        "file": "<素材路径>",
+        "note": "示意数据图"
+       }
+      },
+      {
+       "type": "bullets",
+       "items": [
+        "……"
+       ]
+      }
+     ]
+    }
+   },
+   "summary": "……"
+  }
+ },
+ {
+  "id": "th.bigfig",
+  "name": "P04 大图解读",
+  "use_when": "论文框架、技术总图、核心结果图",
+  "focus": "大图 17 列 + 侧栏三段解读",
+  "skeleton": {
+   "layout": "page",
+   "number": "3.1",
+   "title": "预测结果",
+   "lead": "……",
+   "preset": "hero",
+   "regions": {
+    "main": {
+     "items": [
+      {
+       "type": "figure",
+       "image": {
+        "source": "ref_ppt",
+        "file": "<素材路径>",
+        "note": "关键 Fig（原图，完整保留）"
+       },
+       "caption": "图 1 ……（原文 Fig. 4）"
+      }
+     ]
+    },
+    "side": {
+     "items": [
+      {
+       "type": "section",
+       "head": "看到什么",
+       "items": [
+        "……"
+       ]
+      },
+      {
+       "type": "section",
+       "head": "说明什么",
+       "items": [
+        "……"
+       ]
+      }
+     ],
+     "valign": "spread"
+    }
+   },
+   "summary": "……"
+  }
+ },
+ {
+  "id": "th.process",
+  "name": "P05 研究流程",
+  "use_when": "研究步骤、实施过程",
+  "focus": "步骤 + 每步小图",
+  "skeleton": {
+   "layout": "page",
+   "number": "2.2",
+   "title": "研究流程",
+   "regions": {
+    "main": [
+     {
+      "type": "steps",
+      "items": [
+       {
+        "title": "数据准备",
+        "text": "……"
+       },
+       {
+        "title": "特征提取",
+        "text": "……"
+       },
+       {
+        "title": "模型构建",
+        "text": "……"
+       },
+       {
+        "title": "验证评估",
+        "text": "……"
+       }
+      ]
+     }
+    ]
+   },
+   "summary": "……"
+  }
+ },
+ {
+  "id": "th.route",
+  "name": "P06 技术路线",
+  "use_when": "数据层 / 方法层 / 验证层",
+  "focus": "大括号或表格矩阵",
+  "skeleton": {
+   "layout": "page",
+   "number": "2.3",
+   "title": "技术路线",
+   "regions": {
+    "main": [
+     {
+      "type": "tree",
+      "root": "研究目标",
+      "branches": [
+       {
+        "label": "数据层",
+        "items": [
+         "……"
+        ]
+       },
+       {
+        "label": "方法层",
+        "items": [
+         "……"
+        ]
+       },
+       {
+        "label": "验证层",
+        "items": [
+         "……"
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": "th.three",
+  "name": "P09 三栏并列",
+  "use_when": "三个方向、三项任务、三条结论",
+  "focus": "栏首 + 中图 + 2 条要点",
+  "skeleton": {
+   "layout": "page",
+   "number": "4.1",
+   "title": "三个研究方向",
+   "preset": "three",
+   "regions": {
+    "a": {
+     "head": "方向一",
+     "items": [
+      {
+       "type": "figure",
+       "image": {
+        "source": "ref_ppt",
+        "file": "<素材路径>",
+        "note": "中图"
+       }
+      },
+      {
+       "type": "bullets",
+       "items": [
+        "……",
+        "……"
+       ]
+      }
+     ]
+    },
+    "b": {
+     "head": "方向二",
+     "items": [
+      {
+       "type": "figure",
+       "image": {
+        "source": "ref_ppt",
+        "file": "<素材路径>",
+        "note": "中图"
+       }
+      },
+      {
+       "type": "bullets",
+       "items": [
+        "……"
+       ]
+      }
+     ]
+    },
+    "c": {
+     "head": "方向三",
+     "items": [
+      {
+       "type": "figure",
+       "image": {
+        "source": "ref_ppt",
+        "file": "<素材路径>",
+        "note": "中图"
+       }
+      },
+      {
+       "type": "bullets",
+       "items": [
+        "……"
+       ]
+      }
+     ]
+    }
+   }
+  }
+ },
+ {
+  "id": "th.table",
+  "name": "P10 对比表 + 图",
+  "use_when": "多维对比、效益汇总",
+  "focus": "表左图右",
+  "skeleton": {
+   "layout": "page",
+   "number": "3.6",
+   "title": "两种方案对比",
+   "preset": "media_right",
+   "regions": {
+    "text": {
+     "items": [
+      {
+       "type": "table",
+       "columns": [
+        "维度",
+        "方案A",
+        "方案B"
+       ],
+       "rows": [
+        [
+         "……",
+         "……",
+         "……"
+        ]
+       ],
+       "highlight_col": 2
+      }
+     ]
+    },
+    "media": {
+     "items": [
+      {
+       "type": "figure",
+       "image": {
+        "source": "ref_ppt",
+        "file": "<素材路径>",
+        "note": "指标图"
+       }
+      }
+     ]
+    }
+   },
+   "summary": "……"
+  }
+ },
+ {
+  "id": "th.timeline",
+  "name": "P11 时间轴计划",
+  "use_when": "研究计划、阶段安排",
+  "focus": "时间轴 + 阶段成果",
+  "skeleton": {
+   "layout": "page",
+   "number": "4.3",
+   "title": "研究计划",
+   "regions": {
+    "main": [
+     {
+      "type": "timeline",
+      "events": [
+       {
+        "time": "2026.09",
+        "title": "文献与数据",
+        "text": "……"
+       },
+       {
+        "time": "2027.01",
+        "title": "方法研究",
+        "text": "……"
+       },
+       {
+        "time": "2027.06",
+        "title": "验证与写作",
+        "text": "……"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": "th.conclusion",
+  "name": "P12 结论行",
+  "use_when": "主要结论、创新点",
+  "focus": "编号结论 + 小图",
+  "skeleton": {
+   "layout": "page",
+   "number": "4.5",
+   "title": "主要结论",
+   "regions": {
+    "main": [
+     {
+      "type": "cards",
+      "cols": 3,
+      "items": [
+       {
+        "title": "结论一",
+        "text": "……",
+        "image": {
+         "source": "ref_ppt",
+         "file": "<素材路径>",
+         "note": "小图"
+        }
+       },
+       {
+        "title": "结论二",
+        "text": "……",
+        "image": {
+         "source": "ref_ppt",
+         "file": "<素材路径>",
+         "note": "小图"
+        }
+       },
+       {
+        "title": "结论三",
+        "text": "……",
+        "image": {
+         "source": "ref_ppt",
+         "file": "<素材路径>",
+         "note": "小图"
+        }
+       }
+      ]
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": "th.progress",
+  "name": "P14 进展总表（组会）",
+  "use_when": "组会：上次约定 / 本期完成 / 偏差",
+  "focus": "表格",
+  "skeleton": {
+   "layout": "page",
+   "number": "1",
+   "title": "本期进展",
+   "regions": {
+    "main": [
+     {
+      "type": "table",
+      "columns": [
+       "上次约定",
+       "本期完成（证据）",
+       "状态",
+       "偏差与下一步"
+      ],
+      "rows": [
+       [
+        "……",
+        "……",
+        "完成",
+        "……"
+       ]
+      ]
+     },
+     {
+      "type": "note",
+      "title": "本期最重要的变化",
+      "text": "……"
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": "th.paper",
+  "name": "P15 论文信息卡（文献汇报）",
+  "use_when": "文献汇报第一页内容页",
+  "focus": "论文信息 + 首页截图",
+  "skeleton": {
+   "layout": "page",
+   "number": "1",
+   "title": "论文信息",
+   "preset": "media_left",
+   "regions": {
+    "media": {
+     "items": [
+      {
+       "type": "figure",
+       "image": {
+        "source": "ref_ppt",
+        "file": "<素材路径>",
+        "note": "论文首页截图"
+       }
+      }
+     ]
+    },
+    "text": {
+     "items": [
+      {
+       "type": "kv",
+       "items": [
+        [
+         "期刊",
+         "……"
+        ],
+        [
+         "作者",
+         "……"
+        ],
+        [
+         "一句话",
+         "……"
+        ]
+       ]
+      },
+      {
+       "type": "section",
+       "head": "为什么选这篇",
+       "items": [
+        "……"
+       ]
+      }
+     ]
+    }
+   }
+  }
+ },
+ {
+  "id": "th.closing",
+  "name": "结束页",
+  "use_when": "最后一页",
+  "focus": "回到核心 + 致谢",
+  "skeleton": {
+   "layout": "page",
+   "kind": "closing",
+   "title": "敬请各位老师批评指正",
+   "points": [
+    "……"
+   ]
+  }
+ }
+]

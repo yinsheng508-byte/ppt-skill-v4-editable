@@ -1,0 +1,397 @@
+[
+ {
+  "id": "rp.cover",
+  "name": "封面",
+  "use_when": "第一页",
+  "focus": "左标题右图",
+  "skeleton": {
+   "layout": "page",
+   "kind": "cover",
+   "title": "2026 年第三季度工作汇报",
+   "subtitle": "市场部 · 张某",
+   "info": [
+    "2026 年 10 月"
+   ],
+   "image": {
+    "source": "ref_ppt",
+    "file": "<素材路径>",
+    "note": "公司/产品照片"
+   }
+  }
+ },
+ {
+  "id": "rp.agenda",
+  "name": "目录",
+  "use_when": "第二页",
+  "focus": "编号目录",
+  "skeleton": {
+   "layout": "page",
+   "kind": "agenda",
+   "items": [
+    {
+     "title": "核心成果"
+    },
+    {
+     "title": "重点工作"
+    },
+    {
+     "title": "问题与改进"
+    },
+    {
+     "title": "下季度计划"
+    }
+   ]
+  }
+ },
+ {
+  "id": "rp.headline",
+  "name": "一页结论",
+  "use_when": "目录后：先给结论",
+  "focus": "关键数字 + 一句话结论",
+  "skeleton": {
+   "layout": "page",
+   "kicker": "核心结论",
+   "title": "Q3 营收同比增长 18%，新客户贡献过半",
+   "regions": {
+    "main": [
+     {
+      "type": "metrics",
+      "items": [
+       {
+        "value": "1.28 亿",
+        "label": "营收",
+        "desc": "同比 +18%"
+       },
+       {
+        "value": "56%",
+        "label": "新客户占比",
+        "desc": "……",
+        "hl": true
+       },
+       {
+        "value": "92%",
+        "label": "目标完成率",
+        "desc": "……"
+       }
+      ]
+     }
+    ]
+   },
+   "summary": "……"
+  }
+ },
+ {
+  "id": "rp.chart",
+  "name": "图表 + 洞察",
+  "use_when": "趋势、结构、对比数据",
+  "focus": "原生图表 + 右侧三条洞察",
+  "skeleton": {
+   "layout": "page",
+   "kicker": "经营数据",
+   "title": "新客户收入连续三个月增长",
+   "preset": "hero",
+   "regions": {
+    "main": {
+     "items": [
+      {
+       "type": "chart",
+       "chart": {
+        "type": "column",
+        "categories": [
+         "7月",
+         "8月",
+         "9月"
+        ],
+        "series": [
+         {
+          "name": "新客户",
+          "values": [
+           1,
+           2,
+           3
+          ]
+         }
+        ],
+        "unit": "万",
+        "source": "财务系统"
+       }
+      }
+     ]
+    },
+    "side": {
+     "items": [
+      {
+       "type": "section",
+       "head": "洞察",
+       "items": [
+        "……",
+        "……",
+        "……"
+       ]
+      }
+     ]
+    }
+   }
+  }
+ },
+ {
+  "id": "rp.target",
+  "name": "目标 vs 实际",
+  "use_when": "目标完成情况",
+  "focus": "表格高亮差异",
+  "skeleton": {
+   "layout": "page",
+   "kicker": "目标达成",
+   "title": "三项指标达成，一项落后",
+   "regions": {
+    "main": [
+     {
+      "type": "table",
+      "columns": [
+       "指标",
+       "目标",
+       "实际",
+       "完成率"
+      ],
+      "rows": [
+       [
+        "……",
+        "……",
+        "……",
+        "**86%**"
+       ]
+      ],
+      "highlight_col": 3
+     }
+    ]
+   },
+   "summary": "……"
+  }
+ },
+ {
+  "id": "rp.work",
+  "name": "重点工作（卡片）",
+  "use_when": "分项介绍重点项目",
+  "focus": "卡片：图 + 标题 + 成果",
+  "skeleton": {
+   "layout": "page",
+   "kicker": "重点工作",
+   "title": "三个重点项目全部上线",
+   "regions": {
+    "main": [
+     {
+      "type": "cards",
+      "cols": 3,
+      "items": [
+       {
+        "title": "项目一",
+        "text": "成果……",
+        "image": {
+         "source": "ref_ppt",
+         "file": "<素材路径>",
+         "note": "项目截图/现场照片"
+        }
+       },
+       {
+        "title": "项目二",
+        "text": "……",
+        "image": {
+         "source": "ref_ppt",
+         "file": "<素材路径>",
+         "note": "……"
+        }
+       },
+       {
+        "title": "项目三",
+        "text": "……",
+        "image": {
+         "source": "ref_ppt",
+         "file": "<素材路径>",
+         "note": "……"
+        }
+       }
+      ]
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": "rp.problem",
+  "name": "问题—原因—对策",
+  "use_when": "问题分析、复盘",
+  "focus": "三栏对应",
+  "skeleton": {
+   "layout": "page",
+   "kicker": "问题与改进",
+   "title": "交付延期主要卡在需求变更",
+   "preset": "three",
+   "regions": {
+    "a": {
+     "head": "问题",
+     "fill": "card",
+     "items": [
+      {
+       "type": "bullets",
+       "items": [
+        "……"
+       ]
+      }
+     ]
+    },
+    "b": {
+     "head": "原因",
+     "fill": "card",
+     "items": [
+      {
+       "type": "bullets",
+       "items": [
+        "……"
+       ]
+      }
+     ]
+    },
+    "c": {
+     "head": "对策",
+     "fill": "card",
+     "items": [
+      {
+       "type": "bullets",
+       "items": [
+        "……"
+       ]
+      }
+     ]
+    }
+   }
+  }
+ },
+ {
+  "id": "rp.milestone",
+  "name": "里程碑 / 进度",
+  "use_when": "项目进展",
+  "focus": "时间轴",
+  "skeleton": {
+   "layout": "page",
+   "kicker": "项目进展",
+   "title": "……",
+   "regions": {
+    "main": [
+     {
+      "type": "timeline",
+      "events": [
+       {
+        "time": "7月",
+        "title": "……",
+        "text": "……"
+       },
+       {
+        "time": "8月",
+        "title": "……",
+        "text": "……"
+       },
+       {
+        "time": "9月",
+        "title": "……",
+        "text": "……"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": "rp.plan",
+  "name": "下阶段计划",
+  "use_when": "计划与分工",
+  "focus": "表格：事项 / 目标 / 负责人 / 时间",
+  "skeleton": {
+   "layout": "page",
+   "kicker": "下季度计划",
+   "title": "……",
+   "regions": {
+    "main": [
+     {
+      "type": "table",
+      "columns": [
+       "事项",
+       "目标",
+       "负责人",
+       "完成时间"
+      ],
+      "rows": [
+       [
+        "……",
+        "……",
+        "……",
+        "……"
+       ]
+      ]
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": "rp.ask",
+  "name": "资源需求",
+  "use_when": "需要领导支持的事",
+  "focus": "标签+说明",
+  "skeleton": {
+   "layout": "page",
+   "kicker": "需要支持",
+   "title": "……",
+   "preset": "media_right",
+   "regions": {
+    "text": {
+     "items": [
+      {
+       "type": "kv",
+       "items": [
+        [
+         "人力",
+         "……"
+        ],
+        [
+         "预算",
+         "……"
+        ],
+        [
+         "协调",
+         "……"
+        ]
+       ]
+      }
+     ]
+    },
+    "media": {
+     "items": [
+      {
+       "type": "figure",
+       "image": {
+        "source": "ref_ppt",
+        "file": "<素材路径>",
+        "note": "相关照片"
+       }
+      }
+     ]
+    }
+   }
+  }
+ },
+ {
+  "id": "rp.closing",
+  "name": "结束",
+  "use_when": "最后一页",
+  "focus": "回到结论",
+  "skeleton": {
+   "layout": "page",
+   "kind": "closing",
+   "title": "谢谢",
+   "points": [
+    "……"
+   ]
+  }
+ }
+]

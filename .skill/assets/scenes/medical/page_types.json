@@ -1,0 +1,390 @@
+[
+ {
+  "id": "md.cover",
+  "name": "封面",
+  "use_when": "第一页",
+  "focus": "左标题右图",
+  "skeleton": {
+   "layout": "page",
+   "kind": "cover",
+   "title": "一例急性心肌梗死患者的护理查房",
+   "subtitle": "心内科 · 护理组",
+   "info": [
+    "2026 年 11 月"
+   ],
+   "image": {
+    "source": "ref_ppt",
+    "file": "<素材路径>",
+    "note": "科室/临床场景照片"
+   }
+  }
+ },
+ {
+  "id": "md.case",
+  "name": "病例介绍",
+  "use_when": "查房、病例汇报第一页",
+  "focus": "病例信息 kv + 检查图",
+  "skeleton": {
+   "layout": "page",
+   "kicker": "病例介绍",
+   "title": "患者基本情况",
+   "preset": "media_right",
+   "regions": {
+    "text": {
+     "items": [
+      {
+       "type": "kv",
+       "items": [
+        [
+         "患者",
+         "李某，男，62 岁"
+        ],
+        [
+         "主诉",
+         "……"
+        ],
+        [
+         "诊断",
+         "……"
+        ],
+        [
+         "既往史",
+         "……"
+        ]
+       ]
+      }
+     ]
+    },
+    "media": {
+     "items": [
+      {
+       "type": "figure",
+       "image": {
+        "source": "ref_ppt",
+        "file": "<素材路径>",
+        "note": "心电图/影像（去标识化）"
+       },
+       "caption": "入院心电图"
+      }
+     ]
+    }
+   }
+  }
+ },
+ {
+  "id": "md.course",
+  "name": "病程时间轴",
+  "use_when": "入院—治疗—转归",
+  "focus": "时间轴",
+  "skeleton": {
+   "layout": "page",
+   "kicker": "病程经过",
+   "title": "……",
+   "regions": {
+    "main": [
+     {
+      "type": "timeline",
+      "events": [
+       {
+        "time": "D1",
+        "title": "入院",
+        "text": "……"
+       },
+       {
+        "time": "D2",
+        "title": "PCI 术后",
+        "text": "……"
+       },
+       {
+        "time": "D7",
+        "title": "出院",
+        "text": "……"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": "md.labs",
+  "name": "检验指标表",
+  "use_when": "关键检验结果",
+  "focus": "表格，异常值 **标出**",
+  "skeleton": {
+   "layout": "page",
+   "kicker": "辅助检查",
+   "title": "心肌酶谱明显升高",
+   "regions": {
+    "main": [
+     {
+      "type": "table",
+      "columns": [
+       "项目",
+       "结果",
+       "参考范围",
+       "判断"
+      ],
+      "rows": [
+       [
+        "肌钙蛋白 I",
+        "**12.6 ng/mL**",
+        "<0.04",
+        "↑"
+       ]
+      ]
+     }
+    ]
+   },
+   "summary": "……"
+  }
+ },
+ {
+  "id": "md.pio",
+  "name": "护理问题—措施—评价（PIO）",
+  "use_when": "护理诊断与计划",
+  "focus": "三栏或表格",
+  "skeleton": {
+   "layout": "page",
+   "kicker": "护理计划",
+   "title": "首优护理问题：急性疼痛",
+   "preset": "three",
+   "regions": {
+    "a": {
+     "head": "护理问题",
+     "fill": "card",
+     "items": [
+      {
+       "type": "bullets",
+       "items": [
+        "……"
+       ]
+      }
+     ]
+    },
+    "b": {
+     "head": "护理措施",
+     "fill": "card",
+     "items": [
+      {
+       "type": "bullets",
+       "items": [
+        "……",
+        "……"
+       ]
+      }
+     ]
+    },
+    "c": {
+     "head": "效果评价",
+     "fill": "card",
+     "items": [
+      {
+       "type": "bullets",
+       "items": [
+        "……"
+       ]
+      }
+     ]
+    }
+   }
+  }
+ },
+ {
+  "id": "md.sop",
+  "name": "操作流程（SOP）",
+  "use_when": "护理操作、急救流程",
+  "focus": "竖向步骤 + 操作照片",
+  "skeleton": {
+   "layout": "page",
+   "kicker": "操作规范",
+   "title": "……",
+   "preset": "media_right",
+   "regions": {
+    "text": {
+     "items": [
+      {
+       "type": "steps",
+       "direction": "v",
+       "items": [
+        {
+         "title": "核对",
+         "text": "……"
+        },
+        {
+         "title": "评估",
+         "text": "……"
+        },
+        {
+         "title": "操作",
+         "text": "……"
+        },
+        {
+         "title": "观察",
+         "text": "……"
+        }
+       ]
+      }
+     ]
+    },
+    "media": {
+     "items": [
+      {
+       "type": "figure",
+       "image": {
+        "source": "ref_ppt",
+        "file": "<素材路径>",
+        "note": "操作照片/示意图"
+       }
+      }
+     ]
+    }
+   }
+  }
+ },
+ {
+  "id": "md.dodont",
+  "name": "注意事项（✓ / ✗）",
+  "use_when": "健康宣教、出院指导",
+  "focus": "两栏清单 + 图",
+  "skeleton": {
+   "layout": "page",
+   "kicker": "出院指导",
+   "title": "这些要做，这些别做",
+   "preset": "split",
+   "regions": {
+    "left": {
+     "head": "要做",
+     "items": [
+      {
+       "type": "checklist",
+       "items": [
+        {
+         "text": "……",
+         "ok": true
+        }
+       ]
+      }
+     ]
+    },
+    "right": {
+     "head": "不要做",
+     "items": [
+      {
+       "type": "checklist",
+       "items": [
+        {
+         "text": "……",
+         "ok": false
+        }
+       ]
+      }
+     ]
+    }
+   }
+  }
+ },
+ {
+  "id": "md.anatomy",
+  "name": "解剖 / 病理示意（引线标注）",
+  "use_when": "知识讲解",
+  "focus": "标注图",
+  "skeleton": {
+   "layout": "page",
+   "kicker": "知识拓展",
+   "title": "冠状动脉的分布",
+   "regions": {
+    "main": [
+     {
+      "type": "figure",
+      "image": {
+       "source": "textbook",
+       "file": "<素材路径>",
+       "note": "解剖图（课本/权威图谱，写清出处）"
+      },
+      "labels": [
+       {
+        "text": "左前降支",
+        "x": 0.55,
+        "y": 0.4
+       }
+      ]
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": "md.drug",
+  "name": "用药表",
+  "use_when": "药物与观察要点",
+  "focus": "表格",
+  "skeleton": {
+   "layout": "page",
+   "kicker": "用药护理",
+   "title": "……",
+   "regions": {
+    "main": [
+     {
+      "type": "table",
+      "columns": [
+       "药物",
+       "剂量用法",
+       "作用",
+       "观察要点"
+      ],
+      "rows": [
+       [
+        "……",
+        "按医嘱",
+        "……",
+        "……"
+       ]
+      ]
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": "md.discuss",
+  "name": "讨论 / 提问",
+  "use_when": "查房讨论",
+  "focus": "问答",
+  "skeleton": {
+   "layout": "page",
+   "kicker": "查房讨论",
+   "title": "……",
+   "regions": {
+    "main": [
+     {
+      "type": "qa",
+      "label": "问题1",
+      "q": "……",
+      "a": "……"
+     },
+     {
+      "type": "qa",
+      "label": "问题2",
+      "q": "……",
+      "a": "……"
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": "md.closing",
+  "name": "结束",
+  "use_when": "最后一页",
+  "focus": "总结要点",
+  "skeleton": {
+   "layout": "page",
+   "kind": "closing",
+   "title": "谢谢",
+   "points": [
+    "……"
+   ]
+  }
+ }
+]

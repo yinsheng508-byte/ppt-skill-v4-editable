@@ -1,0 +1,34 @@
+{
+ "id": "k12_sky",
+ "name": "K12 清新蓝",
+ "scenes": [
+  "K12课件",
+  "理科",
+  "科普",
+  "培训"
+ ],
+ "colors": {
+  "primary": "1A6FE8",
+  "primary_dark": "0B3B8C",
+  "accent": "FF8A1F",
+  "bg": "EEF4FF",
+  "bg2": "FFFFFF",
+  "surface": "FFFFFF",
+  "tint": "E2EDFF",
+  "accent_tint": "FFF1E2",
+  "text": "16233A",
+  "muted": "66758C",
+  "line": "DCE5F2"
+ },
+ "fonts": {
+  "title": "微软雅黑",
+  "body": "微软雅黑",
+  "num": "Arial"
+ },
+ "radius": 22,
+ "shadow": true,
+ "overlay": "light",
+ "illustration_style": "明亮通透的3D卡通插画风格，柔和蓝色天空与暖橙色点缀，干净留白，适合初中课堂，无文字",
+ "style": "board",
+ "photo_frame": "stamp"
+}

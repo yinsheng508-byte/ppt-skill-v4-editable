@@ -1,0 +1,34 @@
+{
+ "id": "k12_jade",
+ "name": "青绿山河（千里江山风）",
+ "scenes": [
+  "历史",
+  "语文",
+  "地理",
+  "K12课件"
+ ],
+ "colors": {
+  "primary": "1B6B63",
+  "primary_dark": "0F423D",
+  "accent": "D4843E",
+  "bg": "EEF5F2",
+  "bg2": "F9FCFB",
+  "surface": "FFFFFF",
+  "tint": "DAEBE5",
+  "accent_tint": "FAECDC",
+  "text": "182B29",
+  "muted": "607774",
+  "line": "CDE0DA"
+ },
+ "fonts": {
+  "title": "微软雅黑",
+  "body": "微软雅黑",
+  "num": "Georgia"
+ },
+ "radius": 14,
+ "shadow": true,
+ "overlay": "light",
+ "illustration_style": "中国古典青绿山水设色插画风格，石青石绿与暖赭泥金交织，意境开阔清雅，无文字",
+ "style": "editorial",
+ "photo_frame": "round"
+}

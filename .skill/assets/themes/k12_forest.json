@@ -1,0 +1,34 @@
+{
+ "id": "k12_forest",
+ "name": "K12 自然绿",
+ "scenes": [
+  "K12课件",
+  "生物",
+  "地理",
+  "自然科普"
+ ],
+ "colors": {
+  "primary": "2E8B3E",
+  "primary_dark": "174D23",
+  "accent": "F2A31B",
+  "bg": "EFF6EC",
+  "bg2": "FFFFFF",
+  "surface": "FFFFFF",
+  "tint": "DDEFD8",
+  "accent_tint": "FFF3DA",
+  "text": "1C2B1E",
+  "muted": "687867",
+  "line": "D6E6D1"
+ },
+ "fonts": {
+  "title": "微软雅黑",
+  "body": "微软雅黑",
+  "num": "Arial"
+ },
+ "radius": 22,
+ "shadow": true,
+ "overlay": "light",
+ "illustration_style": "清新自然的绘本插画风格，嫩绿植物与温暖阳光，柔和水彩质感，适合中小学课堂，无文字",
+ "style": "board",
+ "photo_frame": "stamp"
+}

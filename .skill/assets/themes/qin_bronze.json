@@ -1,0 +1,33 @@
+{
+ "id": "qin_bronze",
+ "name": "玄黑鎏金（大秦史诗风）",
+ "scenes": [
+  "历史",
+  "K12课件",
+  "传统文化"
+ ],
+ "colors": {
+  "primary": "23262B",
+  "primary_dark": "14161A",
+  "accent": "C59237",
+  "bg": "F3F0EA",
+  "bg2": "FAF8F5",
+  "surface": "FFFFFF",
+  "tint": "E6E0D4",
+  "accent_tint": "F7EEDB",
+  "text": "1D1F23",
+  "muted": "6E6A63",
+  "line": "DCD5C7"
+ },
+ "fonts": {
+  "title": "微软雅黑",
+  "body": "微软雅黑",
+  "num": "Georgia"
+ },
+ "radius": 8,
+ "shadow": true,
+ "overlay": "dark",
+ "illustration_style": "恢弘大气的中国古代历史史诗厚涂插画，玄黑与青铜鎏金光影点缀，庄重威严，无文字",
+ "style": "editorial",
+ "photo_frame": "round"
+}
